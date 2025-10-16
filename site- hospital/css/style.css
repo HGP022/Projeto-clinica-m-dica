@@ -1,0 +1,373 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.6;
+  background: #fff;
+  color: #333;
+  padding: 10px 60px;
+  overflow-x: hidden;
+}
+
+header{
+    padding: 10px 60px;
+    margin-bottom: 40px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #007bff;
+
+
+
+}
+
+.logo img{
+    width: 40px;
+    height: 40px;
+    position: relative;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.btn-primary{
+    background: #007bff;
+    color: #fff;
+    padding: 13px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover{
+    background: #007bff;
+}
+
+.hero{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-height: 100vh;
+    padding: 60px 100px;
+    margin-top: -180px;
+
+}
+.hero-text{
+    flex: 1;
+    margin-top: 90px;
+}
+
+.subtitle {
+    color: #007bff;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.hero-text h1{
+    font-size: 48px;
+    font-weight: bold;
+    color: #1a2a4f;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-text .description{
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 25px;
+    margin-top: 20px;
+}
+
+.stats{
+    display: flex;
+    gap: 30px;
+    font-size: 15px;
+    margin-top: 10px;
+    color: #444;
+}
+
+.stats strong{
+    font-size: 25px;
+    color: #1a2a4f;
+}
+.hero-imagem{
+    flex: 1;
+    text-align: center;
+}
+.hero-imagem img{
+    max-width: 150%;
+    height: auto;
+}
+
+.about-doctors{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.about-doctors img{
+    width: 500px;
+    height: auto;
+    border-radius: 12px;
+}
+
+.content {
+    flex: 1;
+}
+.content h2{
+    font-size: 32px;
+    color: #1a2a4f;
+    margin-bottom: 20px;
+}
+.content p{
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.faturs{
+    list-style: none;
+    padding: 0;
+    margin-bottom: 50px;
+}
+
+.services{
+    background:#fdfbfb;
+    margin-top: 50px;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    gap: 20px;
+}
+
+.services h2{
+    font-size: 32px;
+    color: #1a2a4f;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+.description{
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.services-card{
+    display: flex;
+
+    flex-direction: row;
+    gap: 25px;
+    margin-bottom: 80px;
+
+}
+
+.services .card{
+  width: 300px;
+  background: #fff;
+  color: #333;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.services .card img {
+  border-radius: 20px;
+  width: 40px;
+  height: 40px;
+  background: #fff;
+}
+
+.card h3{
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.doctors {
+  background: #fff; /* Define o fundo branco da seção */
+  margin-top: 50px; /* Cria espaço acima da seção */
+  display: flex; /* Usa Layout Flexível */
+  flex-direction: column; /* Organiza os itens em coluna */
+  align-items: center; /* Centraliza os itens */
+  justify-content: center; /* Centraliza verticalmente os itens */
+  gap: 20px; /* Espaçamento entre os elementos internos */
+}
+
+.doctors h2 {
+  font-size: 32px; /* Define o tamanho do título */
+  color: #12a4f4; /* Define a cor azul escuro do texto */
+  margin-bottom: 20px; /* Espaço abaixo do título */
+  margin-top: 30px; /* Espaço acima do título */
+}
+
+.doctor-cards {
+  display: flex; /* Exibe os cartões lado a lado */
+  flex-direction: row; /* Organiza os cartões em linha */
+  gap: 25px; /* Espaçamento horizontal entre os cartões */
+  margin-bottom: 80px; /* Espaço inferior da seção de cartões */
+}
+
+.doctors .card {
+  width: 300px; /* Largura fixa do cartão */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil ao redor do cartão */
+  background: #fff; /* Fundo branco do cartão */
+  color: #000; /* Define a cor do texto */
+  border-radius: 10px; /* Arredonda os cantos do cartão */
+  padding: 20px; /* Espaçamento interno do conteúdo */
+  text-align: center; /* Centraliza o texto no cartão */
+}
+
+.doctors .card img {
+  border-radius: 50%; /* Deixa a imagem em formato circular */
+  width: 154px; /* Largura da imagem do médico */
+  height: 150px; /* Altura da imagem do médico */
+  background: #effafd; /* Fundo claro para a imagem */
+}
+
+.card h3 {
+  margin-bottom: 10px; /* Espaço abaixo do nome do médico */
+  margin-top: 10px; /* Espaço acima do nome do médico */
+}
+
+.social-links {
+  gap: 20px; /* Espaçamento entre os ícones sociais */
+  margin-top: 10px; /* Espaço acima do grupo de ícones */
+}
+
+.social-links a {
+  text-decoration: none; /* Remove sublinhado dos links */
+  color: #007BFF; /* Cor azul dos ícones/link */
+  transition: color 0.3s ease; /* Suaviza a mudança de cor no hover */
+}
+
+.social-links img {
+  width: 24px; /* Define a largura dos ícones sociais */
+  height: 24px; /* Define a altura dos ícones sociais */
+  margin: 0 5px; /* Espaço horizontal entre os ícones */
+  margin-top: 10px; /* Espaço superior dos ícones sociais */
+}
+
+.contact {
+  background: #fafafe; /* Fundo claro da seção de contato */
+  margin-top: 50px; /* Espaço acima da seção */
+  display: flex; /* Usa layout flexível */
+  flex-direction: column; /* Organiza os itens em coluna */
+  align-items: center; /* Centraliza horizontalmente os itens */
+  justify-content: center; /* Centraliza verticalmente os itens */
+  gap: 10px; /* Espaçamento entre os elementos internos */
+}
+
+.contact h2 {
+  font-size: 32px; /* Tamanho da fonte do título */
+  color: #12a4f4; /* Cor azul escuro do título */
+  margin-top: 30px; /* Espaço acima do título */
+  margin-bottom: 10px; /* Espaço abaixo do título */
+  text-align: center; /* Centraliza o texto do título */
+}
+
+.contact p {
+  text-align: center; /* Centraliza o texto */
+}
+
+.contact-container {
+  display: flex; /* Usa layout flexível */
+  flex-direction: row; /* Organiza os itens em linha */
+  flex: 1; /* Ocupa toda a largura disponível */
+  justify-content: center; /* Centraliza horizontalmente os itens */
+  align-items: stretch; /* Faz as colunas terem a mesma altura */
+  gap: 20px; /* Espaçamento entre as colunas */
+  padding: 20px; /* Espaçamento interno do container */
+}
+
+.contact-info {
+  background: #fff; /* Fundo branco para informações de contato */
+  height: 600px; /* Altura fixa */
+  display: flex; /* Usa layout flexível */
+  flex: 1; /* Ocupa metade da largura disponível */
+  flex-direction: column; /* Organiza os itens em coluna */
+  gap: 20px; /* Espaçamento entre os elementos internos */
+  padding: 20px; /* Espaçamento interno da coluna */
+  margin-bottom: 20px; /* Espaço inferior (para ajuste visual) */
+}
+
+.contact-item {
+  display: flex; /* Usa layout flexível */
+  flex-direction: row; /* Ícone e texto lado a lado */
+  align-items: center; /* Centraliza os itens */
+  gap: 15px; /* Espaçamento entre ícone e texto */
+  margin-bottom: 15px; /* Espaço abaixo de cada item */
+}
+
+.contact-form {
+  background: #fff; /* Fundo branco para o formulário */
+  display: flex; /* Usa layout flexível */
+  flex-direction: column; /* Organiza os campos em coluna */
+  align-items: center; /* Centraliza horizontalmente os itens */
+  gap: 25px; /* Espaçamento entre os elementos */
+  width: 50%; /* Define largura da coluna */
+  padding: 20px; /* Espaçamento interno */
+  margin-bottom: 80px; /* Espaço inferior do bloco */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+  border-radius: 8px; /* Bordas suavemente arredondadas */
+}
+
+.contact-form h2 {
+  font-size: 32px; /* Tamanho do título do formulário */
+  color: #12a4f4; /* Cor azul escuro do título */
+  margin-top: 30px; /* Espaço acima do título */
+  margin-bottom: 10px; /* Espaço abaixo do título */
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+  width: 60%; /* Largura dos campos e botão */
+  padding: 10px; /* Espaçamento interno */
+  margin-bottom: 40px; /* Espaço abaixo de cada campo */
+  border: none; /* Remove a borda padrão */
+  outline: none; /* Remove o contorno no foco */
+  border-radius: 6px; /* Bordas arredondadas */
+  font-size: 16px; /* Tamanho da fonte */
+}
+
+form input,
+form textarea {
+  background: #fafafe; /* Fundo claro dos campos */
+  border: 1px solid #ddd; /* Borda cinza clara */
+}
+
+
+
+
+
